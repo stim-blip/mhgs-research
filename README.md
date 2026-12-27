@@ -56,6 +56,13 @@ This study audits 52 pre-registered systematic trading hypotheses in spot gold a
 
 ---
 
+## The *Hard to Fool* Quantitative Research Trilogy
+1. **Monograph No. 1 (Gold):** [stim-blip/mhgs-research](https://github.com/stim-blip/mhgs-research) *(this repository)* · [Gumroad](https://pribonezz.gumroad.com/l/hard-to-fool-gold)
+2. **Monograph No. 2 (Crypto):** [stim-blip/mpcs-research](https://github.com/stim-blip/mpcs-research) · [Gumroad](https://pribonezz.gumroad.com/l/hard-to-fool-crypto)
+3. **Monograph No. 3 (Multi-Asset + Dynamic MM):** [stim-blip/mabc-research](https://github.com/stim-blip/mabc-research) · [Gumroad](https://pribonezz.gumroad.com/l/hard-to-fool-multi-asset)
+
+---
+
 ## Citation (BibTeX)
 ```bibtex
 @techreport{nizar2026hardtofool,
