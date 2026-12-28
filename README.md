@@ -12,7 +12,7 @@
 
 Version 1.1 expands the raw bid-ask gold tick archive from 7 years (`309.4M` ticks, `2020–2026`) to **11 full years (`394.4M` ticks across 132 monthly archives, `2016–2026`)**, adding **85.0 million untouched out-of-sample ticks (`2016–2019`)** with zero parameter modification:
 - **Untouched 2016–2019 Microstructure Proof:** Unfiltered intraday reversion loses **`−13.0%`** across `605` trades (`Exp −3.73p`, `PF 0.61`, `t = −4.08`) under wide legacy spreads (`1.74–3.90 bps`), whereas the frozen one-line dimensionless liquidity filter (`spread <= 1.5 bps` & `spread/ATR <= 0.08`) **blocks all 605 losing trades automatically (`0` fills)**.
-- **5-Gate Overfitting Seal Cleared (`5/5` at `N_eff`):** Expanding the Hybrid audit to 11 years drops **CSCV PBO from `52.6%` (flagged) down to `17.5%` (PASS)** across 924 splits, with **Sharpe `+1.24`** (`2x MFT: +1.20`), **MaxDD `4.8%`**, **Calmar `1.36`**, **`t = +4.12`**, **`11/11` positive years (`100%`)**, and **SPA `p = 0.0020`**.
+- **5-Gate Overfitting Seal Cleared (`5/5` at `N_eff`):** Expanding the Hybrid audit to 11 years achieves **CSCV PBO `17.5%` (PASS)** across 924 splits, with **Sharpe `+1.24`** (`2x MFT: +1.20`), **MaxDD `4.8%`**, **Calmar `1.36`**, **`t = +4.12`**, **`11/11` positive years (`100%`)**, and **SPA `p = 0.0020`**.
 - **Honest Regime Caveat:** `373` of `391` realized intraday fills (`95%`) occur in the compressed-spread `2024–2026` liquidity regime (`0.47–0.70 bps`), confirming the intraday leg behaves as a conditional liquidity booster alongside the 17-year all-weather LFT core.
 
 ---
@@ -37,7 +37,7 @@ Version 1.1 expands the raw bid-ask gold tick archive from 7 years (`309.4M` tic
 ### Figure 2. 17-Year MHGS Low-Frequency Core vs. Passive Gold (2010–2026)
 ![17-Year Risk-Adjusted Performance](assets/fig2_17y_equity_dd.png)
 
-### Figure 4. Five-Gate Overfitting Self-Audit (CSCV PBO Across 924 Splits: 17Y LFT vs. 7Y vs. 11Y Hybrid)
+### Figure 4. Five-Gate Overfitting Self-Audit (CSCV PBO Across 924 Splits: 17Y LFT vs. 11Y Hybrid)
 ![CSCV PBO Diagnostic](assets/fig4_cscv_pbo_diagnostics.png)
 
 ---
